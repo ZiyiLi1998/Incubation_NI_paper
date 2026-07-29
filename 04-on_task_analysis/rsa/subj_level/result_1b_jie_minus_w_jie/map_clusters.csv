@@ -1,0 +1,6 @@
+peak_x,peak_y,peak_z,cluster_mean,volume_mm,harvard_oxford
+-26,68,4,4.08 ,536,100.00% Left_Frontal_Pole
+-38,52,0,4.17 ,504,100.00% Left_Frontal_Pole
+34,-22,-24,4.88 ,416,46.15% Right_Temporal_Fusiform_Cortex_posterior_division; 25.00% Right_Parahippocampal_Gyrus_posterior_division; 19.23% Right_Parahippocampal_Gyrus_anterior_division; 9.62% Right_Hippocampus
+-26,18,46,4.12 ,248,67.74% Left_Superior_Frontal_Gyrus; 32.26% Left_Middle_Frontal_Gyrus
+-18,-10,-26,4.04 ,224,78.57% Left_Parahippocampal_Gyrus_anterior_division; 21.43% Left_Hippocampus

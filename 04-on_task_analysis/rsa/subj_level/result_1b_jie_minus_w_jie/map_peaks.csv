@@ -1,0 +1,6 @@
+cluster_id,peak_x,peak_y,peak_z,peak_value,volume_mm,aal,desikan_killiany,harvard_oxford
+1.0,-26.0,68.0,4.0,5.194826126098633,536.0,no_label,Unknown,37.0% Left_Frontal_Pole
+2.0,-38.0,52.0,0.0,5.415767192840576,504.0,Frontal_Mid_2_L,ctx-lh-rostralmiddlefrontal,66.0% Left_Frontal_Pole
+3.0,34.0,-22.0,-24.0,8.514839172363281,416.0,ParaHippocampal_R,Unknown,41.0% Right_Temporal_Fusiform_Cortex_posterior_division; 29.0% Right_Parahippocampal_Gyrus_anterior_division; 10.0% Right_Parahippocampal_Gyrus_posterior_division
+4.0,-26.0,18.0,46.0,5.054707050323486,248.0,Frontal_Mid_2_L,Unknown,34.0% Left_Middle_Frontal_Gyrus; 25.0% Left_Superior_Frontal_Gyrus
+5.0,-18.0,-10.0,-26.0,4.902355194091797,224.0,ParaHippocampal_L,ctx-lh-entorhinal,57.0% Left_Parahippocampal_Gyrus_anterior_division; 28.0% Left_Hippocampus

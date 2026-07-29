@@ -1,0 +1,7 @@
+cluster_id,,peak_x,peak_y,peak_z,cluster_mean,volume_mm,aal,harvard_oxford
+1,,10,-68,22,4.03 ,1664,39.90% Cuneus_R; 34.13% Cuneus_L; 20.67% Precuneus_R,50.48% Right_Cuneal_Cortex; 25.00% Right_Precuneous_Cortex; 18.27% Left_Precuneous_Cortex
+2,,18,-40,-10,4.23 ,1560,38.46% no_label; 26.15% Cerebelum_4_5_R; 18.46% Lingual_R; 9.23% ParaHippocampal_R,46.15% Brain-Stem; 38.97% Right_Lingual_Gyrus; 6.67% no_label; 6.15% Right_Temporal_Occipital_Fusiform_Cortex
+3,,54,-24,12,3.94 ,816,81.37% Temporal_Sup_R; 11.76% SupraMarginal_R; 6.86% Rolandic_Oper_R,48.04% Right_Planum_Temporale; 39.22% Right_Parietal_Operculum_Cortex; 8.82% Right_Supramarginal_Gyrus_posterior_division
+4,,24,-34,-32,4.07 ,808,29.70% no_label; 27.72% Cerebelum_4_5_R; 20.79% Fusiform_R; 20.79% ParaHippocampal_R,34.65% Brain-Stem; 24.75% Right_Temporal_Fusiform_Cortex_posterior_division; 24.75% Right_Parahippocampal_Gyrus_posterior_division; 6.93% Right_Temporal_Occipital_Fusiform_Cortex; 5.94% Right_Hippocampus
+5,,6,-62,2,4.07 ,768,42.71% Vermis_4_5; 41.67% Lingual_R; 14.58% Cerebelum_4_5_L,61.46% Right_Lingual_Gyrus; 20.83% Left_Lingual_Gyrus; 10.42% no_label
+6,,-8,38,48,4.21 ,664,45.78% Frontal_Sup_2_L; 37.35% Frontal_Sup_Medial_L; 16.87% no_label,56.63% Left_Superior_Frontal_Gyrus; 43.37% Left_Frontal_Pole

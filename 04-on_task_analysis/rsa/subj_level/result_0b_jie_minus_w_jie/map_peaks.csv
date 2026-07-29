@@ -1,0 +1,7 @@
+cluster_id,peak_x,peak_y,peak_z,peak_value,volume_mm,aal,desikan_killiany,harvard_oxford
+1.0,10.0,-68.0,22.0,5.366637706756592,1664.0,Cuneus_R,ctx-rh-cuneus,35.0% Right_Cuneal_Cortex; 18.0% Right_Precuneous_Cortex; 14.0% Right_Supracalcarine_Cortex
+2.0,18.0,-40.0,-10.0,6.281147003173828,1560.0,ParaHippocampal_R,ctx-rh-parahippocampal,66.0% Right_Lingual_Gyrus; 19.0% Right_Parahippocampal_Gyrus_posterior_division
+3.0,54.0,-24.0,12.0,4.861634254455566,816.0,Temporal_Sup_R,Unknown,52.0% Right_Planum_Temporale; 18.0% Right_Parietal_Operculum_Cortex; 13.0% Right_Heschl's_Gyrus_(includes_H1_and_H2)
+4.0,24.0,-34.0,-32.0,5.293826103210449,808.0,no_label,Right-Cerebellum-Cortex,11.0% Brain-Stem
+5.0,6.0,-62.0,2.0,5.46159553527832,768.0,Lingual_R,ctx-rh-lingual,71.0% Right_Lingual_Gyrus; 5.0% Right_Intracalcarine_Cortex
+6.0,-8.0,38.0,48.0,5.83698034286499,664.0,Frontal_Sup_Medial_L,Left-Cerebral-White-Matter,24.0% Left_Superior_Frontal_Gyrus; 10.0% Left_Frontal_Pole

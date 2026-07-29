@@ -1,0 +1,33 @@
+onset	duration	trial_type	pic_num	newV
+184.931	120	0b	9999	
+431.305	120	1b	9999	
+3.986	6	w_qian	69	A1
+15.293	6	w_qian	79	A1
+27.383	6	w_qian	36	A1
+38.469	6	w_qian	39	B8
+50.855	6	w_qian	15	B8
+63.087	6	w_hou	39	B8
+75.784	6	w_hou	79	A1
+86.81	6	w_hou	69	A1
+98.912	6	w_hou	36	A1
+110.889	6	w_hou	15	B8
+125.615	6	0b_qian	81	MISS
+138.599	6	0b_qian	13	A1
+149.986	6	0b_qian	49	A1
+161.738	6	0b_qian	55	B3
+173.435	6	0b_qian	25	B8
+309.415	6	0b_hou	55	B3
+322.424	6	0b_hou	81	MISS
+334.107	6	0b_hou	49	A1
+345.544	6	0b_hou	25	B8
+356.947	6	0b_hou	13	A1
+371.927	6	1b_qian	38	B8
+384.79	6	1b_qian	26	B7
+396.554	6	1b_qian	68	B3
+407.608	6	1b_qian	80	B7
+419.798	6	1b_qian	14	B8
+556.245	6	1b_hou	26	B7
+568.578	6	1b_hou	14	B8
+581.554	6	1b_hou	68	B3
+592.942	6	1b_hou	38	B8
+604.352	6	1b_hou	80	B7
